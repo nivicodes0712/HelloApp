@@ -1,16 +1,15 @@
 package org.example;
-
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
 
+        String name;
 
         if (args.length > 0) {
-            System.out.println("Hello " + args[0]);
+            name = args[0];   // Take user input
         } else {
-            System.out.println("Hello");
+            name = "World";   // Default value
         }
 
+        System.out.println("Hello " + name);
     }
 }
